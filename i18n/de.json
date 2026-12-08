@@ -38,5 +38,7 @@
  "a6": "Dateien aus CanvasWorkspace (Web und PC) oder von einer ScanNCut sowie Drucken-und-Schneiden-Dateien .vcm (nur Schnittlinien). Für die andere Richtung, SVG in FCM, macht CanvasWorkspace es kostenlos mit Brother-Konto.",
  "foot": "Kostenlos und Open Source. Keine Verbindung zu Brother Industries; ScanNCut und CanvasWorkspace sind deren Marken. Dateileser auf Basis von open-fcm (MIT).",
  "also": "Silhouette-.studio3-Dateien? Nutzen Sie unseren studio3-Konverter.",
- "src": "Quellcode"
+ "src": "Quellcode",
+ "also_slt": "Schreiben mit Cricut, Silhouette oder Laser? Generator für einlinige Schrift",
+ "also_slt_href": "de/"
 }

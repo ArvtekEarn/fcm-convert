@@ -38,5 +38,7 @@
  "a6": "Files saved by CanvasWorkspace (web and PC) or by a ScanNCut, and print-and-cut .vcm files (cut lines only). For the other direction, SVG to FCM, CanvasWorkspace does it for free with a Brother account.",
  "foot": "Free and open source. Not affiliated with Brother Industries; ScanNCut and CanvasWorkspace are their trademarks. File reader based on open-fcm (MIT).",
  "also": "Silhouette .studio3 files? Use our studio3 converter.",
- "src": "Source code"
+ "src": "Source code",
+ "also_slt": "Writing on a Cricut, Silhouette or laser? Single line font generator",
+ "also_slt_href": ""
 }

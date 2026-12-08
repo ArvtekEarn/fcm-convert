@@ -38,5 +38,7 @@
  "a6": "Bestanden van CanvasWorkspace (web en pc) of van een ScanNCut, en print-en-snijbestanden .vcm (alleen snijlijnen). Voor de andere richting, SVG naar FCM, doet CanvasWorkspace het gratis met een Brother-account.",
  "foot": "Gratis en open source. Niet verbonden aan Brother Industries; ScanNCut en CanvasWorkspace zijn hun merken. Bestandslezer gebaseerd op open-fcm (MIT).",
  "also": "Silhouette .studio3-bestanden? Gebruik onze studio3-converter.",
- "src": "Broncode"
+ "src": "Broncode",
+ "also_slt": "Schrijven met Cricut, Silhouette of laser? Enkellijns lettertype generator",
+ "also_slt_href": "nl/"
 }
