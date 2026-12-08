@@ -1,7 +1,7 @@
-# FCM → SVG, DXF, PDF, PNG
+# FCM → SVG, DXF, PDF, PNG, JPG
 
 Free in-browser converter for Brother ScanNCut `.fcm` cut files (and `.vcm` print-and-cut files): get the cut lines
-as SVG, DXF, PDF or PNG at real size. Nothing is uploaded. Pages in EN, FR, DE, NL, ES, IT, PT.
+as SVG, DXF, PDF, PNG or JPG at real size. Nothing is uploaded. Pages in EN, FR, DE, NL, ES, IT, PT.
 
 - `lib/fcm.js` reader (layout from [open-fcm](https://github.com/markuryy/open-fcm), MIT); `lib/svg.js` from
   [studio3svg](https://github.com/zaydmulani09/studio3svg) (MIT); DXF/PDF/ZIP writers ours.

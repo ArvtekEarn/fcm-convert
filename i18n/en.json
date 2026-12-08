@@ -22,7 +22,7 @@
  "how_h": "How it works",
  "how_1": "Drop one or more .fcm files (or click “Choose files”).",
  "how_2": "Check the preview: the red lines are what you get.",
- "how_3": "Download SVG for Cricut Design Space, Silhouette Studio, Inkscape, Illustrator or Canva; DXF for LightBurn, xTool, laser and CNC software; PDF to print or open anywhere; PNG (300 dpi) as an image.",
+ "how_3": "Download SVG for Cricut Design Space, Silhouette Studio, Inkscape, Illustrator or Canva; DXF for LightBurn, xTool, laser and CNC software; PDF to print or open anywhere; PNG (300 dpi, transparent) or JPG (300 dpi, white background) as an image.",
  "faq_h": "Questions",
  "q1": "How do I open an FCM file without a ScanNCut?",
  "a1": "FCM is Brother’s own format: only the machine and CanvasWorkspace (with a Brother account) read it. This page reads the file directly and gives you standard SVG or DXF files that any program opens.",

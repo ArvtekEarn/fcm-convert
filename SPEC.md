@@ -1,7 +1,7 @@
 # fcm-convert (Lab small bet, built 7 Dec 2026 before his yes; sibling of studio3-convert #39)
 
 ## What
-Static page: Brother ScanNCut .fcm (and print-and-cut .vcm) → SVG / DXF / PDF / PNG, batch ZIP, 7 languages, in the
+Static page: Brother ScanNCut .fcm (and print-and-cut .vcm) → SVG / DXF / PDF / PNG / JPG, batch ZIP, 7 languages, in the
 browser. Same code base as studio3-convert (svg/dxf/pdf/zip writers); only the reader (`lib/fcm.js`) is new.
 
 ## Why (evidence, 7 Dec 2026)
@@ -22,7 +22,7 @@ browser. Same code base as studio3-convert (svg/dxf/pdf/zip writers); only the r
 - Tests: 7 unit tests (exact geometry incl. 30° rotation, scale, Bézier circle within 0.02 mm, VCM, truncation at every
   7th byte and 300 random corruptions → FcmError only); 5 synthetic fixtures (`tests/make_fixtures.py`) + 9 public real
   files (`tests/fetch_corpus.sh`: svg2fcm samples incl. CanvasWorkspace REFERENCE files, fcm_decoder machine files):
-  DXF ezdxf audit + extents ±0.02 mm, PDF page size + bounds ±0.05 mm; Chromium e2e on the FR page (SVG/DXF/PDF/PNG/
+  DXF ezdxf audit + extents ±0.02 mm, PDF page size + bounds ±0.05 mm; Chromium e2e on the FR page (SVG/DXF/PDF/PNG/JPG/
   ZIP, BMP thumbnails, bad-file message, 7 languages). `CORPUS=/tmp/fcm-corpus sh tests/run_all.sh`.
 
 ## Out
